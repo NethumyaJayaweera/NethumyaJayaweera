@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  <img width="100%" src="hero-deck.svg" alt="Nethumya Jayaweera — Developer Bento Overview" />
+</div>
 
-<!--
-**NethumyaJayaweera/NethumyaJayaweera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img width="100%" src="tech-matrix.svg" alt="Full-Stack, IDEs, Hardware & AI Tech Matrix" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<div align="center">
+  <img width="100%" src="approach-deck.svg" alt="How I Approach Building & Dev Lab Telemetry" />
+</div>
+
+<br/>
+
+<p align="center">
+  <a href="https://linkedin.com/in/nethumya-jayaweera"><img src="btn-linkedin.svg" width="49.2%" alt="Connect on LinkedIn" /></a><a href="https://github.com/NethumyaJayaweera"><img src="btn-repos.svg" width="49.2%" alt="Browse My Repositories" /></a>
+</p>
