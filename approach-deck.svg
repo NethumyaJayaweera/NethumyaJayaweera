@@ -1,0 +1,91 @@
+<svg width="1100" height="328" viewBox="0 0 1100 328" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="deckGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0B1933" />
+    </linearGradient>
+    <pattern id="miniDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.1" />
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes steamRise {
+      0% { opacity: 0; transform: translateY(4px); }
+      50% { opacity: 0.9; transform: translateY(-3px); }
+      100% { opacity: 0; transform: translateY(-9px); }
+    }
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .secHdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.9px; }
+    .lead { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #CBD5E1; }
+    .rowCard { fill: #040914; stroke: #1E3A8A; stroke-width: 1.2; }
+    .tagTxt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 800; }
+    .rowText { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #E2E8F0; }
+    .metricNum { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 16px; font-weight: 800; fill: #38BDF8; }
+    .metricLbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #94A3B8; }
+    .steam1 { animation: steamRise 2.4s ease-in-out infinite; }
+    .steam2 { animation: steamRise 2.4s ease-in-out 0.8s infinite; }
+    .beacon { animation: pulseBeacon 2s infinite; }
+  </style>
+
+  
+  <rect x="8" y="8" width="750" height="312" rx="18" fill="url(#deckGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <rect x="8" y="8" width="750" height="312" rx="18" fill="url(#miniDots)" />
+
+  <circle cx="28" cy="30" r="4.5" fill="#38BDF8" class="beacon" />
+  <text x="42" y="34" class="secHdr">07 // HOW I APPROACH BUILDING</text>
+
+  <text x="26" y="62" class="lead">Most people learn a stack by cloning the same to-do app five times. I’d rather build small, scrappy</text>
+  <text x="26" y="82" class="lead">tools that solve an actual problem in front of me—web platforms, mobile apps, Arduino, or AI.</text>
+
+  
+  <rect x="24" y="100" width="718" height="62" rx="12" class="rowCard" />
+  <rect x="36" y="112" width="96" height="22" rx="6" fill="#0F294A" stroke="#38BDF8" stroke-width="1" />
+  <text x="84" y="127" text-anchor="middle" class="tagTxt" fill="#38BDF8">RIGHT NOW</text>
+  <text x="146" y="127" class="rowText">Balancing <tspan font-weight="700" fill="#F8FAFC">Software Engineering</tspan> at <tspan font-weight="700" fill="#38BDF8">Birmingham City University (UK)</tspan> with my degree</text>
+  <text x="146" y="148" class="rowText">at <tspan font-weight="700" fill="#F8FAFC">Univ. of Sri Jayewardenepura</tspan> before switching major to <tspan font-weight="700" fill="#38BDF8">Computer Science</tspan> next year.</text>
+
+  
+  <rect x="24" y="172" width="718" height="62" rx="12" class="rowCard" />
+  <rect x="36" y="184" width="96" height="22" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1" />
+  <text x="84" y="199" text-anchor="middle" class="tagTxt" fill="#A5B4FC">ENDGAME</text>
+  <text x="146" y="199" class="rowText">Bridging <tspan font-weight="700" fill="#F8FAFC">Full-Stack Software Engineering</tspan> with <tspan font-weight="700" fill="#A5B4FC">AI Development &amp; Research</tspan> so intelligent</text>
+  <text x="146" y="220" class="rowText">models actually make it out of Jupyter notebooks and ship as reliable, human-centered products.</text>
+
+  
+  <rect x="24" y="244" width="718" height="62" rx="12" class="rowCard" />
+  <rect x="36" y="256" width="96" height="22" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1" />
+  <text x="84" y="271" text-anchor="middle" class="tagTxt" fill="#34D399">FUN FACT</text>
+  <text x="146" y="271" class="rowText">My browser permanently has <tspan font-weight="700" fill="#34D399">40+ tabs open</tspan>—half official documentation, and the other half</text>
+  <text x="146" y="292" class="rowText">debugging why a single missing semicolon broke the entire build at 2:00 AM.</text>
+
+  
+  <rect x="772" y="8" width="320" height="312" rx="18" fill="url(#deckGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="792" cy="30" r="4.5" fill="#34D399" class="beacon" />
+  <text x="806" y="34" class="secHdr">08 // DEV LAB TELEMETRY</text>
+
+  
+  <g transform="translate(892, 54)">
+    <path d="M26 14 Q29 8 26 2" stroke="#38BDF8" stroke-width="2" fill="none" stroke-linecap="round" class="steam1" />
+    <path d="M40 14 Q43 8 40 2" stroke="#818CF8" stroke-width="2" fill="none" stroke-linecap="round" class="steam2" />
+    <rect x="14" y="20" width="40" height="34" rx="7" fill="#0F294A" stroke="#38BDF8" stroke-width="1.8" />
+    <path d="M54 26 H60 A6 6 0 0 1 60 44 H54" stroke="#38BDF8" stroke-width="1.8" fill="none" />
+    <text x="34" y="41" text-anchor="middle" class="tagTxt" fill="#7DD3FC" font-size="9px">{AI}</text>
+  </g>
+
+  
+  <rect x="790" y="126" width="284" height="50" rx="11" class="rowCard" />
+  <text x="806" y="156" class="metricLbl">To-Do List Clones Built</text>
+  <text x="1056" y="157" text-anchor="end" class="metricNum" fill="#34D399">00</text>
+
+  <rect x="790" y="186" width="284" height="50" rx="11" class="rowCard" />
+  <text x="806" y="216" class="metricLbl">Active University Portals</text>
+  <text x="1056" y="217" text-anchor="end" class="metricNum">02</text>
+
+  <rect x="790" y="246" width="284" height="50" rx="11" class="rowCard" />
+  <text x="806" y="276" class="metricLbl">Open Browser Tabs Right Now</text>
+  <text x="1056" y="277" text-anchor="end" class="metricNum" fill="#FACC15">42+</text>
+</svg>

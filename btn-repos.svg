@@ -1,0 +1,43 @@
+<svg width="540" height="76" viewBox="0 0 540 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="btnGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0B1933" />
+    </linearGradient>
+    <pattern id="btnDots2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.1" />
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes pulseDot2 {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .btnTitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #F8FAFC; }
+    .btnSub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.7px; }
+    .live { animation: pulseDot2 2s infinite ease-in-out; }
+  </style>
+
+  
+  <rect x="4" y="4" width="532" height="68" rx="16" fill="url(#btnGrad2)" stroke="#1E3A8A" stroke-width="1.5" />
+  <rect x="4" y="4" width="532" height="68" rx="16" fill="url(#btnDots2)" />
+
+  
+  <rect x="18" y="16" width="44" height="44" rx="11" fill="#040914" stroke="#2563EB" stroke-width="1.2" />
+  
+  <circle cx="34" cy="30" r="3" stroke="#38BDF8" stroke-width="2" fill="none" />
+  <circle cx="34" cy="46" r="3" stroke="#38BDF8" stroke-width="2" fill="none" />
+  <circle cx="47" cy="34" r="3" stroke="#38BDF8" stroke-width="2" fill="none" />
+  <line x1="34" y1="33" x2="34" y2="43" stroke="#38BDF8" stroke-width="2" />
+  <path d="M34 41 C34 37 47 39 47 37" stroke="#38BDF8" stroke-width="2" fill="none" />
+
+  
+  <text x="76" y="35" class="btnTitle">Browse My Repositories</text>
+  <circle cx="80" cy="50" r="3.5" fill="#34D399" class="live" />
+  <text x="90" y="54" class="btnSub">SOURCE CODE // EXPLORE REAL-WORLD BUILDS</text>
+
+  
+  <rect x="474" y="23" width="46" height="30" rx="9" fill="#040914" stroke="#1E3A8A" stroke-width="1.2" />
+  <path d="M492 38 H502 M498 34 L502 38 L498 42" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

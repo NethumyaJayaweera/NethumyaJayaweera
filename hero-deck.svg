@@ -1,0 +1,129 @@
+<svg width="1100" height="340" viewBox="0 0 1100 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0B1933" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.12" />
+    </pattern>
+  </defs>
+
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.92); }
+    }
+    @keyframes floatBot {
+      0%, 100% { transform: translate(495px, 138px); }
+      50% { transform: translate(495px, 130px); }
+    }
+    @keyframes blinkEyes {
+      0%, 46%, 50%, 96%, 100% { transform: scaleY(1); }
+      48%, 98% { transform: scaleY(0.1); }
+    }
+    @keyframes spinGear {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes sparkFloat {
+      0%, 100% { opacity: 0.25; transform: translateY(0px); }
+      50% { opacity: 1; transform: translateY(-6px); }
+    }
+    .h1 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 29px; font-weight: 800; fill: #F8FAFC; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 600; fill: #38BDF8; }
+    .body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #94A3B8; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.8px; }
+    .uniTitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #F1F5F9; }
+    .uniSub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #94A3B8; }
+    .statText { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #E2E8F0; }
+    .pulseDot { animation: pulse 2s infinite ease-in-out; transform-origin: center; }
+    .botGroup { animation: floatBot 3.4s ease-in-out infinite; }
+    .eyes { animation: blinkEyes 4.5s infinite; transform-origin: 65px 46px; }
+    .gear { animation: spinGear 9s linear infinite; transform-origin: 734px 278px; }
+    .spark { animation: sparkFloat 2.6s ease-in-out infinite; }
+  </style>
+
+  
+  <rect x="8" y="8" width="666" height="324" rx="18" fill="url(#cardGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <rect x="8" y="8" width="666" height="324" rx="18" fill="url(#dotGrid)" />
+
+  
+  <circle cx="32" cy="32" r="5" fill="#1E3A8A" />
+  <circle cx="48" cy="32" r="5" fill="#2563EB" />
+  <circle cx="64" cy="32" r="5" fill="#38BDF8" />
+
+  <rect x="454" y="20" width="200" height="24" rx="12" fill="#040914" stroke="#38BDF8" stroke-opacity="0.45" />
+  <circle cx="470" cy="32" r="4" fill="#38BDF8" class="pulseDot" />
+  <text x="562" y="36" text-anchor="middle" class="mono">DUAL-DEGREE BUILDER</text>
+
+  
+  <text x="34" y="86" class="h1">Hey, I'm Nethumya Jayaweera</text>
+  <text x="34" y="116" class="role">Full-Stack Software Engineer  •  AI Developer &amp; Researcher</text>
+  <text x="34" y="148" class="body">I build practical software for messy real-world problems—</text>
+  <text x="34" y="168" class="body">not "Hello World" demos that collect digital dust.</text>
+
+  
+  <rect x="34" y="196" width="440" height="112" rx="12" fill="#040914" stroke="#1E3A8A" stroke-width="1.2" />
+  <text x="50" y="222" class="statText"><tspan fill="#38BDF8" font-weight="700">GOAL   //</tspan> Full-Stack + Applied AI Research</text>
+  <text x="50" y="248" class="statText"><tspan fill="#38BDF8" font-weight="700">FOCUS  //</tspan> Turning real scenarios into working tools</text>
+  <text x="50" y="274" class="statText"><tspan fill="#38BDF8" font-weight="700">STATUS //</tspan> 2 uni portals, 42 tabs, 1 mission</text>
+  <text x="50" y="296" class="statText" fill="#64748B">&gt; ready_to_ship_solutions.exe _</text>
+
+  
+  <g class="botGroup">
+    <text x="12" y="18" class="mono spark" fill="#7DD3FC">&lt;/&gt;</text>
+    <text x="114" y="24" class="mono spark" fill="#818CF8">{ai}</text>
+    <line x1="65" y1="8" x2="65" y2="22" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+    <circle cx="65" cy="6" r="5" fill="#38BDF8" class="pulseDot" />
+    <polygon points="32,26 42,10 52,26" fill="#1E3A8A" stroke="#38BDF8" stroke-width="1.5" />
+    <polygon points="78,26 88,10 98,26" fill="#1E3A8A" stroke="#38BDF8" stroke-width="1.5" />
+    <rect x="25" y="22" width="80" height="54" rx="16" fill="#0F294A" stroke="#38BDF8" stroke-width="2" />
+    <rect x="33" y="30" width="64" height="36" rx="10" fill="#040914" />
+    <g class="eyes">
+      <circle cx="50" cy="46" r="5" fill="#38BDF8" />
+      <circle cx="80" cy="46" r="5" fill="#38BDF8" />
+    </g>
+    <path d="M 59 54 Q 65 60 71 54" stroke="#38BDF8" stroke-width="2.2" fill="none" stroke-linecap="round" />
+    <rect x="20" y="82" width="90" height="52" rx="8" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.5" />
+    <circle cx="65" cy="108" r="7" fill="#38BDF8" fill-opacity="0.85" />
+    <rect x="10" y="134" width="110" height="8" rx="4" fill="#38BDF8" />
+  </g>
+
+  
+  <rect x="688" y="8" width="404" height="178" rx="18" fill="url(#cardGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <text x="710" y="38" class="mono">🎓 ACADEMIC DUAL-TRACK</text>
+
+  <text x="710" y="72" class="uniTitle">Birmingham City University (UK)</text>
+  <text x="710" y="92" class="uniSub">Software Engineering • Faculty of Computing</text>
+
+  <line x1="710" y1="108" x2="1070" y2="108" stroke="#1E3A8A" stroke-width="1" />
+
+  <text x="710" y="134" class="uniTitle">Univ. of Sri Jayewardenepura</text>
+  <text x="710" y="154" class="uniSub">Humanities &amp; Social Sciences →</text>
+  <text x="710" y="170" class="uniSub" fill="#38BDF8" font-weight="600">Switching Major to Computer Science Next Year</text>
+
+  
+  <rect x="688" y="200" width="404" height="132" rx="18" fill="url(#cardGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <text x="710" y="228" class="mono">⚡ CORE ENGINEERING PILLARS</text>
+
+  
+  <rect x="710" y="242" width="174" height="72" rx="12" fill="#040914" stroke="#2563EB" stroke-opacity="0.6" />
+  <g class="gear">
+    <circle cx="734" cy="278" r="10" stroke="#38BDF8" stroke-width="3" stroke-dasharray="4 3" fill="none" />
+    <circle cx="734" cy="278" r="4" fill="#38BDF8" />
+  </g>
+  <text x="756" y="274" class="uniTitle" font-size="13px">Engineering</text>
+  <text x="756" y="292" class="uniSub" font-size="11px">Architecture &amp; Scale</text>
+
+  
+  <rect x="896" y="242" width="174" height="72" rx="12" fill="#040914" stroke="#2563EB" stroke-opacity="0.6" />
+  <circle cx="920" cy="278" r="11" fill="#1E3A8A" />
+  <circle cx="920" cy="278" r="5" fill="#38BDF8" class="pulseDot" />
+  <text x="942" y="274" class="uniTitle" font-size="13px">Dev &amp; AI Lab</text>
+  <text x="942" y="292" class="uniSub" font-size="11px">Full-Stack &amp; Models</text>
+</svg>
